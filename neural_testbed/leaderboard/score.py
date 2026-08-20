@@ -297,7 +297,7 @@ def combine_leaderboards(boards: Sequence[LeaderboardData]) -> LeaderboardData:
     for agent in board.agents:
       agents.append(agent)
       if agent.name not in names:
-        names.append(names)
+        names.append(agent.name)
       else:
         raise ValueError(f'Duplicate agent={agent.name} encountered.'
                          ' You must rename agent to combine leaderboards.')
